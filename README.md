@@ -210,3 +210,7 @@ npm run smoke                     # headless Chromium plays the real page
 - If the device clock was once set far in the future and then corrected, offline progress pauses until real time catches up with the saved time (live play is unaffected). Saved times more than ten years ahead are discarded.
 - Tested in headless Chromium only. Not yet tested on physical phones, Safari or Firefox, or with a real screen reader.
 - No art beyond inline SVG and no music.
+
+## Cover art
+
+`media/cover.webp` is the catalogue cover (1586 × 992, title baked in). `media/cover.svg` is its editable source, drawn in code with no third-party art or fonts embedded. The manifest points at `/media/rokumon-village/cover.webp`, so hub intake copies the file to `public/media/rokumon-village/` in the hub repository. Not yet approved as final art.

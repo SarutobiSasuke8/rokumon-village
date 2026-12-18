@@ -18,7 +18,7 @@
 - [ ] Give the Seat tier a reason to exist (it opens nothing today)
 - [ ] Check with a real screen reader (NVDA, VoiceOver) and in Safari and Firefox
 - [ ] Hub intake: confirm the bridge events and the grant channels with the hub team
-- [ ] Cover and screenshots for the manifest media fields
+- [ ] Cover and screenshots for the manifest media fields (first cover added 18 December in `media/`; screenshots and logo still open)
 
 ## Later
 
